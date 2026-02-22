@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.env
+
+# opencode CLI files (added locally for self-healing, not needed in repo)
+.opencode/
+INDIECLOUD_CAPABILITIES.md
